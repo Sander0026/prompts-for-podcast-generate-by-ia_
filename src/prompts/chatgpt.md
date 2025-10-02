@@ -1,46 +1,6 @@
-## 🧠 Prompts
+## 🧠 Prompts para ChatGPT
 
-
-ChatGPT：
-
-|   Ação   | prompt                                                                                                                                                                                                                                                                         |
-| :------: | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-|  título  | Você é um roteirista de podcast, e vamos criar um podcast de finança, focado em controle financeiro e eu gostaria de uma ajuda sua para criar 5 sugestões
-de nomes criativos para um podcast de controle financeiro feito por nerds, e que tenha algum trocadilho financeiro e tech no nome
-
-O podcast vai falar sobre dicas e novidades sobre controle financeiro e o que está acontecendo no mercado financeiro
-
-{REGRAS}
-
-- O nome deve ser enxuto, um nome e um subtítulo
-- O nome tenha algum trocadilho financeiro e tech com nomes de franquias conhecidas como harry potter, star wars ou senhor dos anéis
-- O nome deve conter alguma palavra forte que remeta a controle financeiro
-
-{REGRAS NEGATIVAS}
-
-- Não quero que o título contenha palavras em inglês
-                                                        |
-| conteúdo | Você é um roteirista de podcast, e vamos criar um  roteiro de um podcast de finanças, focado em controle financeiro cujo o nome é "A Ordem do Lucro - Dominando o lado próspero da Força" e tem foco em controle financeiro,  com o público alvo de iniciantes em finanças.
-
-o formato do roteiro deve ser
-[INTRODUÇÃO]
-[CURIOSIDADE 1]
-[CURIOSIDADE 2]
-[FINALIZAÇÃO]
-
-{REGRAS}
-
-- no bloco [INTRODUÇÃO] substitua por uma introdução iguais as introduções dos vídeos do canal 'ei nerd', como se fossem escritos pelo Peter Jordan
-- no bloco [CURIOSIDADE 1] substitua por uma curiosidade de finanças
-- no bloco [CURIOSIDADE 2] sobre como melhora a organização financeira
-- no bloco [FINALIZAÇÃO] substitua por uma despedida cool com o final 'Eu sou Alex e esse foi o A Ordem do Lucro dessa semana'
-- use termos de fácil explicação
-- O podcast vai ser apresentado somente por uma pessoa, chamada Alex
-- O podcast deve ser curto
-
-{REGRAS NEGATIVAS}
-
-- Não use muitos termos técnicos
-- Não ultrapasse 5 minutos de duração
- |
-
+| Ação | Prompt |
+| :--- | :--- |
+| **Título** | Você é um roteirista de podcast e vamos criar um podcast de finanças focado em controle financeiro. Gostaria da sua ajuda para criar 5 sugestões de nomes criativos para um podcast de controle financeiro feito por nerds, e que tenha algum trocadilho financeiro e tech no nome.<br><br>O podcast vai falar sobre dicas e novidades sobre controle financeiro e o que está acontecendo no mercado financeiro.<br><br>**{REGRAS}**<br>- O nome deve ser enxuto: um nome e um subtítulo.<br>- O nome deve ter algum trocadilho financeiro e tech com nomes de franquias conhecidas como Harry Potter, Star Wars ou Senhor dos Anéis.<br>- O nome deve conter alguma palavra forte que remeta a controle financeiro.<br><br>**{REGRAS NEGATIVAS}**<br>- Não quero que o título contenha palavras em inglês. |
+| **Conteúdo** | Você é um roteirista de podcast e vamos criar um roteiro para um podcast de finanças focado em controle financeiro, cujo nome é "A Ordem do Lucro - Dominando o lado próspero da Força". O público-alvo são iniciantes em finanças.<br><br>O formato do roteiro deve ser:<br>[INTRODUÇÃO]<br>[CURIOSIDADE 1]<br>[CURIOSIDADE 2]<br>[FINALIZAÇÃO]<br><br>**{REGRAS}**<br>- No bloco [INTRODUÇÃO], substitua por uma introdução igual às dos vídeos do canal 'Ei Nerd', como se fossem escritas pelo Peter Jordan.<br>- No bloco [CURIOSIDADE 1], substitua por uma curiosidade de finanças.<br>- No bloco [CURIOSIDADE 2], fale sobre como melhorar a organização financeira.<br>- No bloco [FINALIZAÇÃO], substitua por uma despedida cool com o final 'Eu sou Alex e esse foi o A Ordem do Lucro desta semana'.<br>- Use termos de fácil explicação.<br>- O podcast será apresentado somente por uma pessoa, chamada Alex.<br>- O podcast deve ser curto.<br><br>**{REGRAS NEGATIVAS}**<br>- Não use muitos termos técnicos.<br>- Não ultrapasse 5 minutos de duração. |
